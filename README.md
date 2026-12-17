@@ -35,7 +35,7 @@ Behind the design is a real business website, not a landing page. Service pages,
 - **A whole website**: 15 finished business pages and a journal, ready for your words and photos
 - **Seven more home pages**: swap in a carousel, a split screen, a one-page site or a product launch
 - **Built to be found**: structured data, titles and share images on every page
-- **Made for AI**: clear rules in the code keep Claude on your design, page after page
+- **Made for AI**: clear rules in the code keep Gallop on your design, page after page
 - **Galleries that sell**: lightbox, masonry, filters and before-and-after stories
 - **Forms and search that work**: enquiries reach your inbox, and visitors find any page as they type
 - **At home on every screen**: designed for phones, tablets and wide desktops
@@ -68,7 +68,7 @@ No template can promise you a ranking. This one makes sure nothing in the code h
 
 ## Make it yours with AI
 
-Open the project in [Gallop](https://gallop.software) or Claude Code and say what you want. Start here:
+Open the project in [Gallop](https://gallop.software) and say what you want. Start here:
 
 ```prompt
 Make this site mine. I run a landscape design studio in Austin called Fern & Stone.
@@ -91,24 +91,15 @@ Check every page the way Google would. Fix weak titles, missing alt text and
 anything in the structured data that is not true of my business.
 ```
 
-AI does well here because the project tells it how. The rules are written down in `CLAUDE.md` and checked automatically, so the tenth page matches the first.
+Gallop does well here because the project tells it how. The rules are written down in the project and checked automatically, so the tenth page matches the first.
 
 ## Get started
 
 1. [Download Gallop](https://gallop.software/download), free for Mac and Windows
 2. Open **Actions**, choose **Speedwell** and use the template
-3. Start the site, then tell the AI about your business
+3. Start the site, then tell Gallop about your business
 
-Prefer your own tools? You need Node.js 22 or newer.
-
-```bash
-git clone https://github.com/gallop-software/speedwell.git my-site
-cd my-site
-npm install
-npm run dev
-```
-
-When you are ready, ask the AI to put it online. Speedwell is set up for Cloudflare Workers, and [the deployment guide](_scripts/deploy-cloudflare.md) covers every step, including email and spam protection.
+When you are ready, ask Gallop to put it online. Speedwell is set up for Cloudflare Workers, and [the deployment guide](_scripts/deploy-cloudflare.md) covers every step, including email and spam protection.
 
 Before you launch, put your own details in `src/app/metadata.tsx`. It is what Google and AI assistants will say about you.
 
