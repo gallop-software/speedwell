@@ -49,7 +49,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/layout-6',
     siteName: 'Veloria',
     title: 'Veloria Botanical Elixir | Premium Non-Alcoholic Beverage',
     description:

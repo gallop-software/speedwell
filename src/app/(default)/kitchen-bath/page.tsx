@@ -39,6 +39,7 @@ const metadata: PageMetadata = {
     'kitchen renovation services',
   ],
   slug: 'kitchen-bath',
+  service: 'Kitchen and Bath Design',
   featuredImage: {
     url: 'https://speedwell-cdn.gallop.software/images/portfolio/kseniachernaya/pexels-kseniachernaya-3952034-lg.jpg',
     width: 1400,
@@ -55,7 +56,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/kitchen-bath',
     siteName: 'Speedwell Interior Design',
     title: 'Kitchen & Bath Design Services | Custom Remodeling Experts',
     description:

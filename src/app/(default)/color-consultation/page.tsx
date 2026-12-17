@@ -43,6 +43,7 @@ const metadata: PageMetadata = {
     'color psychology design',
   ],
   slug: 'color-consultation',
+  service: 'Color Consultation',
   featuredImage: {
     url: 'https://speedwell-cdn.gallop.software/images/portfolio/fotoaibe/pexels-fotoaibe-1571460-lg.jpg',
     width: 1400,
@@ -59,7 +60,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/color-consultation',
     siteName: 'Speedwell Interior Design',
     title: 'Professional Color Consultation Services | Interior Design',
     description:

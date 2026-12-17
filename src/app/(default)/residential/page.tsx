@@ -45,6 +45,7 @@ const metadata: PageMetadata = {
     'home makeover services',
   ],
   slug: 'residential',
+  service: 'Residential Interior Design',
   featuredImage: {
     url: 'https://speedwell-cdn.gallop.software/images/portfolio/pexels-alex-qian-1180283-2343465-lg.jpg',
     width: 1400,
@@ -61,7 +62,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/residential',
     siteName: 'Speedwell Interior Design',
     title: 'Residential Interior Design Services | Transform Your Home',
     description:

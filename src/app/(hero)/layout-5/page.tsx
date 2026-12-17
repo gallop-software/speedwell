@@ -46,7 +46,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/layout-5',
     siteName: 'Speedwell',
     title: 'Layout 5 | Split-Screen with Fixed Left Panel',
     description:
@@ -67,26 +66,6 @@ const metadata: PageMetadata = {
       'Check out our split-screen layout with fixed left panel. Great for highlighting key information while providing detailed content.',
     image: 'https://speedwell-cdn.gallop.software/images/banner-lg.jpg',
   },
-  structuredData: [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://speedwell.gallop.software',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Layout 5',
-          item: 'https://speedwell.gallop.software/layout-5',
-        },
-      ],
-    },
-  ],
 }
 
 export const generateMetadata = () => generatePageMetadata(metadata)

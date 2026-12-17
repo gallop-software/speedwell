@@ -22,7 +22,7 @@ function Content() {
 const metadata: PageMetadata = {
   title: 'Speedwell | Premium Next.js Website Template',
   description:
-    'A beautifully crafted Next.js template with 100+ customizable blocks, built-in SEO optimization, and modern design patterns. Perfect for agencies, startups, and businesses.',
+    'An elegant Next.js website template for small businesses that win clients on taste. Strong design, structured data on every page, and a codebase made to be changed with AI.',
   keywords: [
     'next.js template',
     'react template',
@@ -36,10 +36,9 @@ const metadata: PageMetadata = {
     'modern web design',
     'responsive design',
     'seo optimized',
-    'component library',
   ],
   publishDate: '2024-01-01T00:00:00Z',
-  modifiedDate: '2025-12-22T00:00:00Z',
+  modifiedDate: '2026-12-17T00:00:00Z',
   alternates: {
     canonical: '/',
   },
@@ -47,11 +46,10 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/',
     siteName: 'Speedwell',
     title: 'Speedwell | Premium Next.js Website Template',
     description:
-      'Build stunning websites faster with Speedwell. A premium Next.js template featuring 100+ blocks, TypeScript, Tailwind CSS, and built-in SEO optimization.',
+      'A complete small business website with custom-looking design, built to be found by Google and AI assistants, and made yours by describing what you want.',
     image: {
       url: 'https://speedwell-cdn.gallop.software/images/banner-lg.jpg',
       width: 1400,
@@ -61,29 +59,13 @@ const metadata: PageMetadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@gallopsoftware',
-    creator: '@gallopsoftware',
     title: 'Speedwell | Premium Next.js Website Template',
     description:
-      'Build stunning websites faster with 100+ customizable blocks, TypeScript, Tailwind CSS, and built-in SEO optimization.',
+      'A complete small business website with custom-looking design, built to be found and easy to change with AI.',
     image: 'https://speedwell-cdn.gallop.software/images/banner-lg.jpg',
   },
   category: 'Web Development',
   applicationName: 'Speedwell',
-  structuredData: [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://speedwell.gallop.software',
-        },
-      ],
-    },
-  ],
 }
 
 export const generateMetadata = () => generatePageMetadata(metadata)

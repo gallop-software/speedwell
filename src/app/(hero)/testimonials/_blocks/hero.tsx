@@ -31,7 +31,7 @@ export default function Hero() {
                 src="https://speedwell-cdn.gallop.software/images/portfolio/charlotte-may/pexels-charlotte-may-5825527-lg.jpg"
                 width={1400}
                 height={933}
-                alt="Fugiat cillum sit in adipiscing eiusmod"
+                alt="Loft living room with a blue velvet sofa and a leather armchair"
                 className="w-full h-full object-cover"
                 lazy={false}
               />

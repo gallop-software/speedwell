@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-17
+
+- Structured data is in the HTML of every page, made from the page's own metadata (`src/utils/structured-data.ts`): the page, breadcrumbs, `BlogPosting` for posts and `Service` for service pages
+- The business is described once in `src/app/metadata.tsx`; the placeholder medical details, ratings and reviews are gone
+- Share addresses are made from the canonical path and `NEXT_PUBLIC_PRODUCTION_URL`, so a copied site no longer points at the demo
+- Fonts are no longer preloaded: a page fetches the few files it uses, not all 42
+- The block demo pages (`/block/*`), `npm run blocks` and the iframe height hook are removed
+- New README, and the Cloudflare reference moved to `_scripts/deploy-cloudflare.md`
+
 ## 2026-11-14
 
 - Images are written out in full: every image in the code carries its own URL, width and height from `_data/_studio.json`, and nothing is looked up at runtime. The `size` and `mediaLink` props, `src/utils/studio-helpers.ts` and the studio table in the browser bundle are gone

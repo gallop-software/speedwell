@@ -12,7 +12,7 @@ export default function CallToAction() {
       imageSrc="https://speedwell-cdn.gallop.software/images/portfolio/pexels-pixabay-276724.jpg"
       imageWidth={1920}
       imageHeight={1080}
-      imageAlt="Proident non esse"
+      imageAlt="Living room with red window blinds, pink sofas and dark wood shelving"
       overlayColor="bg-accent5/90"
       height="h-auto"
       innerAlign="content"

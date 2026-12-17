@@ -19,7 +19,7 @@ export default function Hero() {
               src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-alex-qian-1180283-2343465-lg.jpg"
               width={1400}
               height={933}
-              alt="Cupidatat consequat anim adipiscing sint est culpa"
+              alt="Dark paneled living room with leather chairs and tall windows"
               rounded="rounded-none"
               lazy={false}
             />

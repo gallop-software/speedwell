@@ -39,7 +39,7 @@ export default function Hero() {
                   muted
                   playsInline
                   className="w-full h-full object-cover"
-                  aria-label="Ut eiusmod qui ipsum ullamco ipsum incididunt lorem sed et"
+                  aria-label="Dining room with a glass table, white chairs and a modern chandelier"
                 />
               </div>
             </Column>

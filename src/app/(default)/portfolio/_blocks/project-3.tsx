@@ -15,7 +15,7 @@ export default function Project3() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/fotoaibe/pexels-fotoaibe-1571468-lg.jpg"
             width={1400}
             height={935}
-            alt="Non reprehenderit laboris"
+            alt="Living room with a gray sofa and a dark patterned rug"
             className="object-cover"
             rounded="rounded-t-full"
           />

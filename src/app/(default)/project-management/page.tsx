@@ -32,6 +32,7 @@ const metadata: PageMetadata = {
   description:
     'Seamless interior design project management from concept to completion. We coordinate all aspects of your project with precision, ensuring on-time delivery, budget adherence, and exceptional quality.',
   slug: 'project-management',
+  service: 'Interior Design Project Management',
   featuredImage: {
     url: 'https://speedwell-cdn.gallop.software/images/portfolio/charlotte-may/pexels-charlotte-may-5825527-lg.jpg',
     width: 1400,

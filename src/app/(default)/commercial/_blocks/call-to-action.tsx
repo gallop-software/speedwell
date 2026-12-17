@@ -12,7 +12,7 @@ export default function CallToAction() {
       imageSrc="https://speedwell-cdn.gallop.software/images/portfolio/pexels-mikhail-nilov-6707628.jpg"
       imageWidth={2560}
       imageHeight={1707}
-      imageAlt="Ex sunt laboris"
+      imageAlt="Armchair with a pink knitted throw beside a white sideboard"
       overlayColor="bg-accent5/90"
       height="h-auto"
       innerAlign="content"

@@ -18,14 +18,14 @@ export default function Spotlight() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-pixabay-276724-lg.jpg"
             width={1400}
             height={788}
-            alt="Lorem anim pariatur laborum eiusmod labore"
+            alt="Living room with red window blinds, pink sofas and dark wood shelving"
             className="absolute bottom-0 right-0 z-10 w-[75%] object-cover"
           />
           <Image
             src="https://speedwell-cdn.gallop.software/images/portfolio/houzlook/pexels-houzlook-3356416-lg.jpg"
             width={1400}
             height={1759}
-            alt="Duis tempor duis labore duis"
+            alt="Dark dining room with a round table and woven pendant lights"
             className="w-[65%] absolute top-0 left-0 object-cover shadow-2xl"
             rounded="rounded-b-none rounded-t-full"
           />

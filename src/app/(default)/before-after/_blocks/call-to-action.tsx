@@ -11,7 +11,7 @@ export default function CallToAction() {
       imageSrc="https://speedwell-cdn.gallop.software/images/portfolio/fotoaibe/pexels-fotoaibe-1668860.jpg"
       imageWidth={2560}
       imageHeight={1709}
-      imageAlt="Anim laboris fugiat sit magna non sit minim"
+      imageAlt="Round wooden dining table under a globe chandelier in an open living space"
       overlayColor="bg-accent5/90"
       height="h-auto"
       innerAlign="content"

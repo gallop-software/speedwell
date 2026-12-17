@@ -13,7 +13,7 @@ export default function Philosophy() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-pixabay-269218-lg.jpg"
             width={1400}
             height={788}
-            alt="Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod"
+            alt="White living room with a sectional sofa and a low cabinet"
             className="absolute bottom-0 left-0 z-10 w-[75%] object-cover"
             aspect="aspect-[16/9]"
           />
@@ -21,7 +21,7 @@ export default function Philosophy() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-maksgelatin-4352247-lg.jpg"
             width={1400}
             height={2100}
-            alt="Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incid"
+            alt="Wooden daybed with linen cushions and a woven floor pouf"
             className="w-[65%] absolute top-0 right-0 object-cover shadow-2xl"
             rounded="rounded-t-full"
           />

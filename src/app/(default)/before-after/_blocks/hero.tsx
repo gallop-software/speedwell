@@ -17,7 +17,7 @@ export default function Hero() {
                 src="https://speedwell-cdn.gallop.software/images/portfolio/kseniachernaya/pexels-kseniachernaya-6021777-lg.jpg"
                 width={1400}
                 height={2097}
-                alt="Labore voluptate enim aliquip eiusmod occaecat"
+                alt="White kitchen with a pale wood floor, dining table and bench"
                 rounded="rounded-none"
                 lazy={false}
               />

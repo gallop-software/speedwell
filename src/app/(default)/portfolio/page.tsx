@@ -63,7 +63,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/portfolio/',
     siteName: 'Timmerman Interior Design',
     title: 'Our Portfolio of Stunning Interior Design Projects',
     description:
@@ -82,33 +81,6 @@ const metadata: PageMetadata = {
       'Discover innovative interior design solutions and stunning transformations from our award-winning team. Each project tells a unique story of style and function',
     image: 'https://speedwell-cdn.gallop.software/images/banner-lg.jpg',
   },
-  structuredData: [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://speedwell.gallop.software',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Portfolio',
-          item: 'https://speedwell.gallop.software/portfolio',
-        },
-      ],
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'WebPage',
-      '@id': 'https://speedwell.gallop.software/portfolio#webpage',
-      url: 'https://speedwell.gallop.software/portfolio',
-      name: 'Interior Design Portfolio | Timmerman Interior Design',
-    },
-  ],
 }
 
 export const generateMetadata = () => generatePageMetadata(metadata)

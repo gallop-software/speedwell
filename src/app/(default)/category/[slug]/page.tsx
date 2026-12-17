@@ -22,20 +22,22 @@ function toCategoryArray(value?: string | string[]) {
     .filter(Boolean)
 }
 
-export async function generateMetadata({ params }: PageProps) {
-  const { slug } = await params
-  const category = slug ? decodeURIComponent(slug) : ''
-  const categoryTitle = getTitle(category)
+function categoryMetadata(slug?: string): PageMetadata {
+  const categoryTitle = getTitle(slug ? decodeURIComponent(slug) : '')
 
-  const metadata: PageMetadata = {
+  return {
     title: categoryTitle ? `${categoryTitle} | Our Journal` : 'Our Journal',
     description: categoryTitle
       ? `Browse our articles about ${categoryTitle.toLowerCase()}`
       : 'Browse all articles in our journal',
     slug: `category/${slug}`,
+    alternates: { canonical: `/category/${slug}` },
   }
+}
 
-  return generatePageMetadata(metadata, ['category', slug || ''])
+export async function generateMetadata({ params }: PageProps) {
+  const { slug } = await params
+  return generatePageMetadata(categoryMetadata(slug))
 }
 
 export default async function Page({ params }: PageProps) {
@@ -62,11 +64,7 @@ export default async function Page({ params }: PageProps) {
       new Date(a.metadata.date || '').getTime()
   )
 
-  const metadata: PageMetadata = {
-    title: getTitle(category)
-      ? `${getTitle(category)} | Our Journal`
-      : 'Our Journal',
-  }
+  const metadata = categoryMetadata(slug)
 
   return (
     <PageWrapper metadata={metadata}>

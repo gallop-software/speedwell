@@ -44,7 +44,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/layout-7',
     siteName: 'The Mindshift',
     title: 'The Mindshift Podcast | Conversations That Change Perspectives',
     description:
@@ -65,7 +64,6 @@ const metadata: PageMetadata = {
       name: 'The Mindshift Podcast',
       description:
         'Conversations that challenge perspectives and inspire personal growth',
-      url: 'https://speedwell.gallop.software/layout-7',
       author: {
         '@type': 'Person',
         name: 'Sarah Chen',

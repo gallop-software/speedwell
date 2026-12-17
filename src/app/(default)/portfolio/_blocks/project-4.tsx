@@ -18,14 +18,14 @@ export default function Project4() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/fotoaibe/pexels-fotoaibe-1668860-lg.jpg"
             width={1400}
             height={935}
-            alt="Occaecat duis consequat aute minim"
+            alt="Round wooden dining table under a globe chandelier in an open living space"
             className="absolute bottom-0 right-0 z-10 w-[75%] object-cover"
           />
           <Image
             src="https://speedwell-cdn.gallop.software/images/portfolio/jvdm/pexels-jvdm-1457844-lg.jpg"
             width={1400}
             height={2100}
-            alt="Consectetur nulla ullamco"
+            alt="White stairwell with a crystal globe chandelier"
             className="w-[65%] absolute top-0 left-0 object-cover shadow-2xl"
             rounded="rounded-b-none rounded-t-full"
           />

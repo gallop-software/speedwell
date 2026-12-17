@@ -43,6 +43,9 @@ export interface PageMetadata {
     image?: string
   }
   other?: Record<string, string>
+  /** The service the page is about, which adds it to the structured data */
+  service?: string
+  /** More schema.org entries than the ones made from this metadata */
   structuredData?: object[]
 }
 
@@ -51,6 +54,8 @@ export function generatePageMetadata(
   slug?: string[]
 ): Metadata {
   const openGraphImage = metadata?.openGraph?.image
+  const canonical = metadata?.alternates?.canonical
+  const path = canonical ?? (slug ? `/${slug.join('/')}` : '')
 
   return {
     title: metadata?.title || 'Page',
@@ -65,9 +70,7 @@ export function generatePageMetadata(
       }),
       ...metadata?.other,
     },
-    alternates: metadata?.alternates?.canonical
-      ? { canonical: `${baseURL}${metadata.alternates.canonical}` }
-      : undefined,
+    alternates: canonical ? { canonical: `${baseURL}${canonical}` } : undefined,
     authors: metadata?.authors || undefined,
     creator: defaultSEOConfig.creator,
     publisher: defaultSEOConfig.publisher,
@@ -76,11 +79,11 @@ export function generatePageMetadata(
     referrer: 'origin-when-cross-origin',
     robots: defaultSEOConfig.robots,
     openGraph: {
-      type: metadata?.openGraph?.type || 'website',
+      type:
+        metadata?.openGraph?.type ||
+        (path.startsWith('/post/') ? 'article' : 'website'),
       locale: metadata?.openGraph?.locale || 'en_US',
-      url:
-        metadata?.openGraph?.url ||
-        `${baseURL}${slug ? `/${slug.join('/')}` : ''}`,
+      url: metadata?.openGraph?.url || `${baseURL}${path}`,
       siteName: metadata?.openGraph?.siteName || 'Speedwell',
       title: metadata?.openGraph?.title || metadata?.title || 'Page',
       description:

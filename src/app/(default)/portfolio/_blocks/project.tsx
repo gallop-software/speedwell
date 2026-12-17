@@ -15,14 +15,14 @@ export default function Project() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-jworks1124-342800-lg.jpg"
             width={1400}
             height={1093}
-            alt="Nulla lorem commodo"
+            alt="Bathroom with an arched mirror, stone tile and a round basin"
             className="absolute bottom-0 left-0 z-10 w-[75%] object-cover"
           />
           <Image
             src="https://speedwell-cdn.gallop.software/images/portfolio/charlotte-may/pexels-charlotte-may-5824901-lg.jpg"
             width={1400}
             height={2100}
-            alt="Aliquip veniam nostrud"
+            alt="Loft living room with a green velvet sofa and tall plants"
             className="w-[65%] absolute top-0 right-0 object-cover shadow-2xl"
             rounded="rounded-b-none rounded-t-full"
           />

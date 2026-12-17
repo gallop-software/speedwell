@@ -15,7 +15,7 @@ export default function Project2() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-pixabay-276724-lg.jpg"
             width={1400}
             height={788}
-            alt="Magna nostrud deserunt"
+            alt="Living room with red window blinds, pink sofas and dark wood shelving"
             className="object-cover"
           />
         </Column>

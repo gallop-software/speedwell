@@ -13,7 +13,7 @@ export default function Intro() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-pixabay-276724-lg.jpg"
             width={1400}
             height={788}
-            alt="Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tmp"
+            alt="Living room with red window blinds, pink sofas and dark wood shelving"
             className="absolute bottom-0 right-0 z-10 !w-[75%] object-cover"
             aspect="aspect-[16/9]"
             lazy={false}
@@ -22,7 +22,7 @@ export default function Intro() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-karola-g-5942742-lg.jpg"
             width={1400}
             height={2100}
-            alt="Lorem ipsum dolor sit amet consectetur adipiscing elit magna"
+            alt="Tan leather sofa and a marble coffee table in soft daylight"
             className="w-[65%] absolute top-0 left-0 object-cover shadow-2xl"
             rounded="rounded-t-full"
           />

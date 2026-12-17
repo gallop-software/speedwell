@@ -12,7 +12,7 @@ export default function CallToAction() {
       imageSrc="https://speedwell-cdn.gallop.software/images/portfolio/pexels-clickerhappy-584399.jpg"
       imageWidth={2560}
       imageHeight={1693}
-      imageAlt="Culpa nulla minim"
+      imageAlt="Bright living room with a gray sectional sofa and a wooden coffee table"
       overlayColor="bg-accent5/90"
       height="h-auto"
       innerAlign="content"

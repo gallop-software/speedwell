@@ -7,7 +7,6 @@ Speedwell is a Next.js template for small businesses built on the Gallop Canon a
 | File | Regenerate With | Triggered By |
 |---|---|---|
 | `_data/_blog.json` | `npm run blog` | Adding/editing posts in src/app/(post)/post/<slug>/ |
-| `src/app/(demo)/block/[[...slug]]/_block-index.ts` | `npm run blocks` | Block additions/removals |
 | `public/search-index.json` | `npm run search` | Content changes |
 
 ## Build Commands
@@ -21,14 +20,13 @@ Speedwell is a Next.js template for small businesses built on the Gallop Canon a
 | `npm run cf:deploy` | Build and deploy to Cloudflare |
 | `npm run cf:secrets` | Push `.env.production` to the Worker's secret store |
 | `npm run blog` | Regenerate blog metadata |
-| `npm run blocks` | Regenerate blocks catalog |
 | `npm run search` | Regenerate search index |
 | `npm run lint` | ESLint check (run after edits) |
 | `npm run ts` | TypeScript check |
 | `npm run check` | lint + ts combined |
 | `npm run prettier` | Format code |
 
-The site deploys to Cloudflare Workers only. Runtime code must work without a filesystem, and form mail goes through the `EMAIL` binding (`src/utils/send-email.ts`).
+The site deploys to Cloudflare Workers only. Runtime code must work without a filesystem, and form mail goes through the `EMAIL` binding (`src/utils/send-email.ts`). The whole process is in `_scripts/deploy-cloudflare.md`.
 
 ## File & Folder Authority
 
@@ -149,7 +147,7 @@ These patterns are not enforced by ESLint but should be followed.
 - **013: New Component Pattern** — Props for margin/color/fontSize
 - **015: No Inline Hover Styles** — Tailwind for hover states
 - **016: Client Extraction** — Extract hooks to components, not blocks (see Pattern 001 for enforcement)
-- **017: SEO Metadata** — PageMetadata structure, structured data
+- **017: SEO Metadata** — PageMetadata structure, structured data (see Search and AI Discovery)
 
 ## Color Token System
 
@@ -211,6 +209,15 @@ Images are not looked up at runtime. Every image in the code carries its own ful
 - **Cards, profiles and testimonials** take `image` or `img` with `width` and `height`.
 - **Page metadata**: `featuredImage` and `openGraph.image` are `{ url, width, height }`; `twitter.image` and schema.org `image` are the URL.
 - Width and height describe the file. To show an image smaller, keep the file's shape (a 700×414 logo shown at `width={200} height={118}`) or size it with classes.
+
+## Search and AI Discovery
+
+- **The business is described once**, in `defaultStructuredData` in `src/app/metadata.tsx`. It holds the demo's details: replace every one with the real business's before launch, matching its Google Business Profile.
+- **Every page's structured data is made from its `metadata`** by `src/utils/structured-data.ts` and put in the HTML by `PageWrapper`: the page, its breadcrumb, a `BlogPosting` for a post, and a `Service` when `service: '<name>'` is set. Add other types through `structuredData`. Do not write a breadcrumb by hand.
+- Set `alternates.canonical` to the page's path on every page. The share address and the structured data are made from it, with `NEXT_PUBLIC_PRODUCTION_URL` as the domain, so never write the site's own domain in a page.
+- **Never mark up a rating or review** the site does not show, and never invent one.
+- One `h1` a page, a title of about 60 characters, a description of about 155, and `alt` text on every image that says something.
+- Render text on the server. JSON-LD goes in a plain `<script>`, never `next/script`, which adds it only after JavaScript runs.
 
 ## State Management
 

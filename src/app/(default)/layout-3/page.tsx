@@ -48,7 +48,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/layout-3',
     siteName: 'Speedwell',
     title: 'Layout 3 | Multi-Column Content Distribution Design',
     description:
@@ -69,26 +68,6 @@ const metadata: PageMetadata = {
       'Discover our multi-column content distribution design. Ideal for organizing and presenting diverse content in a structured format.',
     image: 'https://speedwell-cdn.gallop.software/images/banner-lg.jpg',
   },
-  structuredData: [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://speedwell.gallop.software',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Layout 3',
-          item: 'https://speedwell.gallop.software/layout-3',
-        },
-      ],
-    },
-  ],
 }
 
 export const generateMetadata = () => generatePageMetadata(metadata)

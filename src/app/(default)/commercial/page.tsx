@@ -39,6 +39,7 @@ const metadata: PageMetadata = {
     'business interior design',
   ],
   slug: 'commercial',
+  service: 'Commercial Interior Design',
   featuredImage: {
     url: 'https://speedwell-cdn.gallop.software/images/portfolio/kseniachernaya/pexels-kseniachernaya-3952034-lg.jpg',
     width: 1400,
@@ -55,7 +56,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/commercial',
     siteName: 'Speedwell Interior Design',
     title: 'Commercial Interior Design Services | Office & Retail Spaces',
     description:

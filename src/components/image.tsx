@@ -33,6 +33,16 @@ export interface ImageProps extends Omit<
   lazy?: boolean
 }
 
+/**
+ * The 700 pixel file beside a `-lg` one, so that a phone is not sent the desktop's. Media
+ * makes both for every image it uploads.
+ */
+function smallerFile(src: string, width: number | undefined) {
+  if (!width || width <= 700 || !/-lg\.(jpe?g|png|webp)$/i.test(src))
+    return undefined
+  return `${src.replace(/-lg(\.\w+)$/, '-md$1')} 700w, ${src} ${width}w`
+}
+
 export function Image({
   src,
   alt = '',
@@ -68,14 +78,19 @@ export function Image({
     className
   )
 
+  const srcSet = smallerFile(src, width)
   const imgTag = (
     <img
+      // Before `src`, so that a browser never starts on the larger file first.
+      srcSet={srcSet}
+      sizes={srcSet && (lazy ? 'auto, 100vw' : '100vw')}
       src={src}
       alt={alt}
       title={title}
       width={width}
       height={height}
       loading={lazy ? 'lazy' : 'eager'}
+      fetchPriority={lazy ? undefined : 'high'}
       style={aspectRatioStyle}
       className={imgClasses}
     />

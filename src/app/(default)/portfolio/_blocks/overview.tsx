@@ -17,7 +17,7 @@ export default function Overview() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/falling4utah/pexels-falling4utah-1080721-lg.jpg"
             width={1400}
             height={933}
-            alt="Quis consequat cillum"
+            alt="White kitchen with a large island, black stools and pendant lights"
             className="object-cover"
           />
         </Column>
@@ -44,14 +44,14 @@ export default function Overview() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-pixabay-269252-lg.jpg"
             width={1400}
             height={1107}
-            alt="Nostrud ipsum magna"
+            alt="Minimal dining room with a wave-shaped pendant light"
             className="absolute bottom-0 right-0 z-10 w-[75%] object-cover"
           />
           <Image
             src="https://speedwell-cdn.gallop.software/images/portfolio/fotoaibe/pexels-fotoaibe-1669799-lg.jpg"
             width={1400}
             height={935}
-            alt="Eiusmod enim sint"
+            alt="Living room with gray sofas, a low media wall and wooden stairs"
             className="w-[65%] absolute top-0 left-0 object-cover shadow-2xl"
             rounded="rounded-b-none rounded-t-full"
           />
@@ -82,7 +82,7 @@ export default function Overview() {
             src="https://speedwell-cdn.gallop.software/images/portfolio/pexels-pixabay-259962-lg.jpg"
             width={1400}
             height={930}
-            alt="Id ullamco ex"
+            alt="Open living room with a wide plank floor and a white sofa"
             className="object-cover"
             rounded="rounded-r-full"
           />

@@ -39,6 +39,7 @@ const metadata: PageMetadata = {
     'furniture specification',
   ],
   slug: 'furniture',
+  service: 'Furniture Selection',
   featuredImage: {
     url: 'https://speedwell-cdn.gallop.software/images/portfolio/fotoaibe/pexels-fotoaibe-1669799-lg.jpg',
     width: 1400,
@@ -55,7 +56,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/furniture',
     siteName: 'Speedwell Interior Design',
     title: 'Furniture Selection Services | Curated Interior Furnishings',
     description:

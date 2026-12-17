@@ -66,7 +66,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/layout-1',
     siteName: 'Speedwell Interior Design',
     title: 'Expert Interior Design Services | Transform Your Space',
     description:
@@ -87,20 +86,6 @@ const metadata: PageMetadata = {
       'Creating stunning interiors for homes and businesses. Expert design, custom furnishings, and complete project management from concept to completion.',
     image: 'https://speedwell-cdn.gallop.software/images/banner-lg.jpg',
   },
-  structuredData: [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://speedwell.gallop.software',
-        },
-      ],
-    },
-  ],
 }
 
 export const generateMetadata = () => generatePageMetadata(metadata)

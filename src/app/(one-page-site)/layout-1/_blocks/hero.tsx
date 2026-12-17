@@ -37,7 +37,7 @@ export default function Hero() {
                 src="https://speedwell-cdn.gallop.software/images/layout-1/pexels-anna-nekrashevich-7552446-lg.jpg"
                 width={1400}
                 height={2100}
-                alt="Labore voluptate enim aliquip eiusmod occaecat"
+                alt="Cork board with pinned notes above a white desk"
                 rounded="rounded-none"
                 lazy={false}
               />
@@ -48,7 +48,7 @@ export default function Hero() {
                   src="https://speedwell-cdn.gallop.software/images/layout-1/pexels-ron-lach-8760891-lg.jpg"
                   width={1400}
                   height={2100}
-                  alt="Labore voluptate enim aliquip eiusmod occaecat"
+                  alt="Hand choosing from a set of color samples"
                   rounded="rounded-none"
                   lazy={false}
                 />

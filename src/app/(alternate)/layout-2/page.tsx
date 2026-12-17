@@ -44,7 +44,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/layout-2',
     siteName: 'Speedwell',
     title: 'Navbar Style 2 | Alternate Navigation Layout',
     description:
@@ -65,26 +64,6 @@ const metadata: PageMetadata = {
       'Explore the second navbar style with a clean, modern design. Features a centered logo layout with balanced navigation links on either side.',
     image: 'https://speedwell-cdn.gallop.software/images/banner-lg.jpg',
   },
-  structuredData: [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://speedwell.gallop.software',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Navbar Style 2',
-          item: 'https://speedwell.gallop.software/layout-2',
-        },
-      ],
-    },
-  ],
 }
 
 export const generateMetadata = () => generatePageMetadata(metadata)

@@ -50,7 +50,6 @@ const metadata: PageMetadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://speedwell.gallop.software/layout-4',
     siteName: 'Speedwell',
     title: 'Layout 4 | Full-Width Carousel Presentation Style',
     description:
@@ -71,26 +70,6 @@ const metadata: PageMetadata = {
       'Experience our full-width carousel presentation style. Perfect for showcasing featured content and creating engaging visual narratives.',
     image: 'https://speedwell-cdn.gallop.software/images/banner-lg.jpg',
   },
-  structuredData: [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://speedwell.gallop.software',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Layout 4',
-          item: 'https://speedwell.gallop.software/layout-4',
-        },
-      ],
-    },
-  ],
 }
 
 export const generateMetadata = () => generatePageMetadata(metadata)

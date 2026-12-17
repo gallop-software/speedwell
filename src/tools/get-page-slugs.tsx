@@ -8,7 +8,6 @@ type PageSlugItem = {
   uri: string
 }
 
-const BLOCKED_ROUTE_GROUPS = ['(demo)']
 const EXCLUDED_FOLDERS = [
   'api',
   'post', // Posts are handled separately
@@ -67,7 +66,6 @@ export async function getPageSlugs(): Promise<{ pageSlugs: PageSlugItem[] }> {
       entry.name.startsWith('(') &&
       entry.name.endsWith(')')
     ) {
-      if (BLOCKED_ROUTE_GROUPS.includes(entry.name)) continue
       scanRouteGroup(path.join(appDir, entry.name))
     }
   }
