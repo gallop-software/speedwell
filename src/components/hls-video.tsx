@@ -231,7 +231,13 @@ export function HlsVideo({
       id={id}
       ref={setRefs}
       className={clsx(className, 'relative overflow-hidden')}
-      style={{ aspectRatio: `${w || 16} / ${h || 9}` }}
+      // A `cover` box takes its size from its parent, so it gets no ratio:
+      // with a fixed height the ratio gave the box an intrinsic width
+      // (1422px at 800px tall), which widened its grid column and pushed
+      // the column beside it off the page.
+      style={
+        fit === 'cover' ? undefined : { aspectRatio: `${w || 16} / ${h || 9}` }
+      }
     >
       <video
         ref={videoRef}
