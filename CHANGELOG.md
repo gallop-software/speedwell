@@ -10,6 +10,7 @@
 - New README, and the Cloudflare reference moved to `_scripts/deploy-cloudflare.md`
 - Videos stream from the site's own CDN: `HlsVideo` (`src/components/hls-video.tsx`) plays an HLS ladder through hls.js, loaded only when a video is near, and one video plays at a time. The home page's two videos use it, and nothing is loaded from Vimeo there
 - `_scripts/video/encode-hls.mjs` turns a video in the bucket into the ladder and a poster
+- Vimeo is gone from the template: `VideoPopup` and `VideoBackground` take a playlist `src` and a `poster` and play through `HlsVideo`; `VimeoPlayer`, `VimeoAutoPlayer`, `Video` and `@vimeo/player` are removed
 
 ## 2026-11-14
 

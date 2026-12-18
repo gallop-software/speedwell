@@ -109,7 +109,14 @@ const fps = num / (den || 1)
 const gop = Math.round(fps * 2)
 const nativeH = video.height - (video.height % 2)
 
-const topH = Math.min(nativeH, maxHeight - (maxHeight % 2))
+// Capped first, then made even: with no --max-height the cap is Infinity,
+// and Infinity % 2 is NaN.
+const cappedH = Math.min(nativeH, maxHeight)
+const topH = cappedH - (cappedH % 2)
+if (!(topH > 0))
+  throw new Error(
+    `no usable height for ${mediaPath} (source ${video.height}px, --max-height ${maxHeight})`
+  )
 
 const heights = [
   ...new Set(

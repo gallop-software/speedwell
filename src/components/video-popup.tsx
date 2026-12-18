@@ -2,72 +2,55 @@
 
 import { useState } from 'react'
 import { Dialog, DialogPanel } from '@headlessui/react'
-import Script from 'next/script'
 import clsx from 'clsx'
 import xMarkIcon from '@iconify/icons-heroicons/x-mark-20-solid'
 import { Icon } from '@/components/icon'
-import { VimeoPlayer } from '@/components/vimeo-player'
-
-function getVideoId(url?: string): string | undefined {
-  if (!url) return undefined
-
-  // YouTube: https://www.youtube.com/watch?v=VIDEO_ID
-  const ytMatch = url.match(
-    /(?:youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]+)/
-  )
-  if (ytMatch) return `youtube-${ytMatch[1]}`
-
-  // Vimeo: https://player.vimeo.com/video/VIDEO_ID
-  const vimeoMatch = url.match(/vimeo\.com\/video\/(\d+)/)
-  if (vimeoMatch) return `vimeo-${vimeoMatch[1]}`
-
-  return undefined
-}
+import { HlsVideo } from '@/components/hls-video'
 
 export function VideoPopup({
   children,
-  url = undefined,
-  embed = undefined,
+  src,
+  poster,
+  title,
   className,
 }: {
   children: React.ReactNode
-  url?: string | undefined
-  embed?: any
+  /** Full address of the HLS master playlist on the CDN */
+  src: string
+  /** Full address of the poster shown until the video starts */
+  poster: string
+  /** What the video is, for screen readers and search engines */
+  title: string
   className?: string
 }) {
   const [isOpen, setIsOpen] = useState(false)
-  const iframe = embed?.wpBlockEmbedWrapper?.iframe || undefined
 
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
-    name: iframe?._title,
-    contentUrl: iframe?._src,
-    embedUrl: url,
+    name: title,
+    contentUrl: src,
+    thumbnailUrl: poster,
   }
-
-  const videoId = getVideoId(iframe?._src)
 
   return (
     <>
-      {videoId && (
-        <Script
-          id={videoId}
-          type="application/ld+json"
-        >
-          {JSON.stringify(schema)}
-        </Script>
-      )}
-      <a
-        href={url || '#'}
-        onClick={(event) => {
-          event.preventDefault()
-          setIsOpen(true)
+      {/* A plain script, so the data is in the HTML the server sends:
+          next/script adds JSON-LD only after JavaScript runs. */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(schema).replace(/</g, '\\u003c'),
         }}
-        className={clsx(className, 'block')}
+      />
+      <button
+        type="button"
+        aria-label={`Play video: ${title}`}
+        onClick={() => setIsOpen(true)}
+        className={clsx(className, 'block cursor-pointer')}
       >
         {children}
-      </a>
+      </button>
       <Dialog
         transition
         as="div"
@@ -81,7 +64,20 @@ export function VideoPopup({
             onClick={() => setIsOpen(false)}
             className="bg-body/50 backdrop-blur-md transition-opacity opacity-100 fixed inset-0 shadow-lg w-full max-w-full z-10 flex items-center justify-center px-4 sm:px-14"
           >
-            {embed && <VimeoPlayer embed={embed} />}
+            {/* A click on the player works its controls; only a click
+                beside it closes the popup. */}
+            <div
+              onClick={(event) => event.stopPropagation()}
+              className="w-full mx-auto max-w-6xl"
+            >
+              <HlsVideo
+                src={src}
+                poster={poster}
+                loop={false}
+                className="w-full rounded-md"
+                aria-label={title}
+              />
+            </div>
           </div>
           <button
             type="button"

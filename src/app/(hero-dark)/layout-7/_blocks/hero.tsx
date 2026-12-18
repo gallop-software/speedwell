@@ -13,11 +13,8 @@ export default function Hero() {
   return (
     <div className="relative bg-contrast overflow-hidden pt-navbar min-h-0 flex items-center justify-center">
       <VideoBackground
-        videoId="1151997268"
-        videoHash="ec0ec60a5d"
-        posterImage="https://speedwell-cdn.gallop.software/images/layout-7/video-image-lg.png"
-        posterWidth={1400}
-        posterHeight={788}
+        src="https://speedwell-cdn.gallop.software/videos/layout-7-hero-hls/master.m3u8"
+        poster="https://speedwell-cdn.gallop.software/images/videos/layout-7-hero-poster.jpg"
         gradientOverlay="bg-gradient-to-br from-purple-900/40 via-overlay/60 to-overlay/80"
       />
 
