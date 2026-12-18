@@ -175,6 +175,7 @@ All colors use semantic tokens defined in `src/styles/tailwind.css` `@theme`:
 - `Button` - props: `href`, `variant`, `icon`, `iconPlacement`, `margin`, `dark` (dark prop flips light/dark variant class sets (render-time boolean, not CSS dark mode))
 - `Icon` (Iconify icon wrapper. Always include sizing class (w-5 h-5))
 - `Image` - props: `src`, `width`, `height`, `alt`, `href`, `caption`, `rounded`, `aspect` (Write the full URL, width and height from `_data/_studio.json` — see Adding an Image. An `href` to an image file opens the lightbox)
+- `HlsVideo` - the site's video player (`src/components/hls-video.tsx`, from webplant.media). Props: `src` (full address of an HLS master playlist on the CDN), `poster` (full address of the poster), `aspectRatio`, `fit` (`cover` crops the picture to a box sized by its parent), `controls`, `muted`, `loop`, `autoplay` (play in view, pause out of view), `playbackRate`, `aria-label`. Streams through hls.js, loaded on demand, and only one video plays at a time (`src/hooks/use-active-video.ts`). A video is `videos/<slug>.mp4` in the bucket plus `videos/<slug>-hls/master.m3u8` and `videos/<slug>-poster.jpg`, made with `node _scripts/video/encode-hls.mjs videos/<slug>.mp4 --out <tmp> --upload` (add `--max-height 1440` for a 4K source, so no rendition is larger than a player can show). hls.js fetches the playlist with XHR, so the bucket carries a CORS policy (GET/HEAD from the site's domain and localhost:3000; `wrangler r2 bucket cors list <bucket>`): a site on a new domain has to be added there, or every video fails with a CORS error while its poster still shows
 
 ## Adding an Image
 
@@ -223,7 +224,7 @@ Images are not looked up at runtime. Every image in the code carries its own ful
 
 valtio store at `src/state.ts`. Read with `useSnapshot(state)`, write with `state.propName = value`.
 
-Available state: `playVideo`, `offsetTop`, `windowHeight`, `lastOffsetTop`, `isScrolling`, `dialogOpen`, `scrollingDirection`, `lastScrollingDirection`, `lockScrollDirection`.
+Available state: `playVideo`, `offsetTop`, `windowHeight`, `lastOffsetTop`, `isScrolling`, `dialogOpen`, `activeVideoId` (the one `HlsVideo` allowed to play, managed by `useActiveVideo`), `scrollingDirection`, `lastScrollingDirection`, `lockScrollDirection`.
 
 ## Template-Specific Rules
 

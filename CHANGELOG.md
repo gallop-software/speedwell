@@ -8,6 +8,8 @@
 - Fonts are no longer preloaded: a page fetches the few files it uses, not all 42
 - The block demo pages (`/block/*`), `npm run blocks` and the iframe height hook are removed
 - New README, and the Cloudflare reference moved to `_scripts/deploy-cloudflare.md`
+- Videos stream from the site's own CDN: `HlsVideo` (`src/components/hls-video.tsx`) plays an HLS ladder through hls.js, loaded only when a video is near, and one video plays at a time. The home page's two videos use it, and nothing is loaded from Vimeo there
+- `_scripts/video/encode-hls.mjs` turns a video in the bucket into the ladder and a poster
 
 ## 2026-11-14
 

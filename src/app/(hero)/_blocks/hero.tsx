@@ -8,8 +8,7 @@ import { Accent } from '@/components/accent'
 import { Gradient } from '@/components/gradient'
 import { Section } from '@/components/section'
 import { Columns, Column } from '@/components/columns'
-import { VimeoAutoPlayer } from '@/components/vimeo-auto-player'
-import { Video } from '@/components/video'
+import { HlsVideo } from '@/components/hls-video'
 import arrowDownIcon from '@iconify/icons-heroicons/arrow-down-20-solid'
 import playCircleIcon from '@iconify/icons-lucide/play-circle'
 
@@ -33,12 +32,12 @@ export default function Hero() {
           >
             <Column className="pt-10">
               <div className="overflow-hidden rounded-t-full relative h-[500px] lg:h-[800px] w-full mx-auto max-w-2xl lg:max-w-none">
-                <Video
-                  src="https://speedwell-cdn.gallop.software/videos/hero-op.mp4"
-                  loop
-                  muted
-                  playsInline
-                  className="w-full h-full object-cover"
+                <HlsVideo
+                  src="https://speedwell-cdn.gallop.software/videos/hero-hls/master.m3u8"
+                  poster="https://speedwell-cdn.gallop.software/images/videos/hero-poster-lg.jpg"
+                  controls={false}
+                  fit="cover"
+                  className="w-full h-full"
                   aria-label="Dining room with a glass table, white chairs and a modern chandelier"
                 />
               </div>
@@ -113,10 +112,12 @@ export default function Hero() {
             delivering results that exceed expectations and stand the test of
             time in both quality and style.
           </Paragraph>
-          <VimeoAutoPlayer
-            videoId="1134529903"
+          <HlsVideo
+            src="https://speedwell-cdn.gallop.software/videos/hero-hls/master.m3u8"
+            poster="https://speedwell-cdn.gallop.software/images/videos/hero-poster-lg.jpg"
             id="video"
-            className="mt-16 w-full max-w-5xl"
+            className="mt-16 w-full max-w-5xl rounded-xl shadow-2xl ring-1 ring-contrast-dark/10"
+            aria-label="A walk through a dining room with a glass table, white chairs and a modern chandelier"
           />
         </div>
       </Section>

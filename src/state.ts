@@ -7,6 +7,10 @@ const state = proxy({
   lastOffsetTop: 0,
   isScrolling: false,
   dialogOpen: false,
+  // Id of the video currently allowed to play. Only one plays at a time, so
+  // concurrent autoplay attempts don't get blocked by the browser. Managed by
+  // `useActiveVideo` in hooks/use-active-video.ts.
+  activeVideoId: null as string | null,
   scrollingDirection: 'down',
   lastScrollingDirection: 'down',
   lockScrollDirection: false,
