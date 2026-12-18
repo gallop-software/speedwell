@@ -106,9 +106,9 @@ export default function Hero() {
         <div className="w-full xl:w-5/12 flex items-start justify-center pt-8 xl:pt-32">
           <VideoPopup
             className="relative p-2 rounded-full border-2 border-body bg-body/10 hover:bg-body/20 transition-colors duration-300 ease-in-out"
-            src="https://speedwell-cdn.gallop.software/videos/hero-hls/master.m3u8"
-            poster="https://speedwell-cdn.gallop.software/images/videos/hero-poster-lg.jpg"
-            title="Interior Design Showcase"
+            src="https://speedwell-cdn.gallop.software/videos/layout-3-showcase-hls/master.m3u8"
+            poster="https://speedwell-cdn.gallop.software/images/videos/layout-3-showcase-poster-lg.jpg"
+            title="Photography Showcase"
           >
             <div className="relative w-36 h-36 flex items-center justify-center">
               {/* Circle text animation */}
